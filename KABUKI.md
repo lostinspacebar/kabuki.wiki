@@ -1,0 +1,1 @@
+KABUKI is a small game engine that is being made for fun. It may or may not be finished and may or may not be used for an actual game. This is a passion project for a bored programmer.
